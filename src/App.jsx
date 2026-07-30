@@ -1,11 +1,17 @@
-import Accordian from './Acccordian/Accordian'
-import  './App.css'
+import Accordian from './components/Acccordian'
+import RandomHexGenrator from './components/RandomHexColor'
+import './App.css'
 const App = () => {
   return (
     <div className='wrapper'>
 
       {/**Accordian*/}
       <Accordian />
+
+
+      
+      {/**Accordian*/}
+      <RandomHexGenrator />
     </div>
   )
 }
